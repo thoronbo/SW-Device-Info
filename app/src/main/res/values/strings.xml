@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SW设备信息</string>
+    <string name="studio_name">深维工坊工作室</string>
+
+    <!-- CPU -->
+    <string name="cpu_title">CPU 处理器</string>
+    <string name="cpu_cores">核心数量</string>
+    <string name="cpu_architecture">架构</string>
+    <string name="cpu_processor">处理器</string>
+    <string name="cpu_freq">频率</string>
+    <string name="cpu_usage">使用率</string>
+    <string name="cpu_core">核心 %d</string>
+
+    <!-- GPU -->
+    <string name="gpu_title">GPU 图形处理器</string>
+    <string name="gpu_renderer">渲染器</string>
+    <string name="gpu_vendor">厂商</string>
+    <string name="gpu_version">版本</string>
+    <string name="gpu_usage">GPU使用率</string>
+
+    <!-- 内存 -->
+    <string name="memory_title">内存</string>
+    <string name="memory_total">总内存</string>
+    <string name="memory_used">已使用</string>
+    <string name="memory_available">可用</string>
+    <string name="memory_usage">使用率</string>
+
+    <!-- 存储 -->
+    <string name="storage_title">存储空间</string>
+    <string name="storage_internal">内部存储</string>
+    <string name="storage_used">已使用</string>
+    <string name="storage_available">可用</string>
+    <string name="storage_total">总容量</string>
+
+    <!-- 系统 -->
+    <string name="system_title">系统信息</string>
+    <string name="system_android">Android版本</string>
+    <string name="system_api">API级别</string>
+    <string name="system_brand">品牌</string>
+    <string name="system_model">型号</string>
+    <string name="system_build">构建版本</string>
+    <string name="system_security">安全补丁</string>
+    <string name="system_bootloader">Bootloader</string>
+
+    <!-- 网络 -->
+    <string name="network_title">网络状态</string>
+    <string name="network_type">网络类型</string>
+    <string name="network_ip">IP地址</string>
+    <string name="network_mac">MAC地址</string>
+    <string name="network_wifi">WiFi状态</string>
+    <string name="network_mobile">移动数据</string>
+    <string name="network_speed">连接速度</string>
+
+    <!-- 电池 -->
+    <string name="battery_title">电池信息</string>
+    <string name="battery_level">电量</string>
+    <string name="battery_status">状态</string>
+    <string name="battery_temperature">温度</string>
+    <string name="battery_voltage">电压</string>
+    <string name="battery_health">健康度</string>
+    <string name="battery_technology">技术</string>
+    <string name="battery_charging">充电状态</string>
+
+    <!-- 屏幕 -->
+    <string name="display_title">屏幕信息</string>
+    <string name="display_resolution">分辨率</string>
+    <string name="display_density">像素密度</string>
+    <string name="display_size">屏幕尺寸</string>
+    <string name="display_refresh">刷新率</string>
+    <string name="display_brightness">亮度</string>
+
+    <!-- 摄像头 -->
+    <string name="camera_title">摄像头</string>
+    <string name="camera_count">摄像头数量</string>
+    <string name="camera_resolution">最大分辨率</string>
+    <string name="camera_facing">前置/后置</string>
+
+    <!-- 传感器 -->
+    <string name="sensor_title">传感器</string>
+    <string name="sensor_count">传感器数量</string>
+    <string name="sensor_list">传感器列表</string>
+
+    <!-- 设备温度 -->
+    <string name="thermal_title">设备温度</string>
+
+    <!-- 后台软件与服务 -->
+    <string name="background_title">后台软件与服务</string>
+    <string name="background_running">运行中服务</string>
+    <string name="background_processes">进程数</string>
+    <string name="background_apps">后台应用</string>
+
+    <!-- 通用 -->
+    <string name="loading">加载中…</string>
+    <string name="not_available">不可用</string>
+    <string name="unknown">未知</string>
+    <string name="refresh">刷新</string>
+</resources>
